@@ -1,2 +1,2 @@
-Текст из мастера
-data2
+branch2 X
+branch2 Y
