@@ -1,2 +1,2 @@
-"Новый текст 1" 
-data1
+new content A
+new content B
