@@ -1,5 +1,4 @@
-main Y1
-main Y2
+
 <?php
 $matrix = [
     [1, 5, 3],

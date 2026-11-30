@@ -1,5 +1,4 @@
-new content A
-new content B
+
 <?php
 $users = [
     ["name" => "Иван", "age" => 25],
