@@ -1,2 +1,2 @@
-branch2 X
-branch2 Y
+main Y1
+main Y2
